@@ -2,10 +2,10 @@
 layout: home
 # Your research interests, shown as the "Keywords" line under the abstract.
 keywords:
-  - algebraic QFT
+  - Algebraic QFT
   - QFT on spacetimes with boundary
-  - geometrical aspects of gauge theory
-  - renormalisation flow
+  - Geometrical aspects of gauge theory
+  - Renormalisation flow
 ---
 
 I am a PhD student in mathematical physics at the University of York, supervised by
