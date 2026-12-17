@@ -1,7 +1,8 @@
-
+---
 title: "New preprint: Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology"
 description: "Description"
 label: Preprint
+---
 
 My new paper, *Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology* is now on the arXiv! [arXiv:2612.27069](https://arxiv.org/abs/2612.27069). 
 
