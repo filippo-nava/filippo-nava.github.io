@@ -6,6 +6,8 @@ label: Preprint
 
 My new paper, *Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology* is now on the arXiv! You can find it at [arXiv:2612.27069](https://arxiv.org/abs/2612.27069). 
 
+I plan to write a post on this work soon :-)
+
 
 <!-- ---
 title: "New preprint: Title of your second paper"
