@@ -21,7 +21,7 @@ author:
   # How your name appears in author lists; it is set in bold on the
   # Research page so readers can spot you among co-authors.
   citation_name: "FN"
-  cv_pdf: "/assets/cv.pdf"              # replace this file with your own CV
+  cv_pdf: "/assets/curriculum_english.pdf"              # replace this file with your own CV
 
 # Profiles shown under "Contact". Delete a line, or leave its url empty,
 # to hide it. Add any others in the same format.
@@ -44,7 +44,7 @@ profiles:
 # Replace them with any image (a photo of mountains, your blackboard, ...).
 hero_image: /assets/images/hero.png
 hero_alt: "A dotted landscape in oxblood, rust and ochre: a random-wave field seen in perspective"
-intro_image: /assets/images/chladni.png   # shown beside your bio until you set author.photo
+intro_image: /assets/images/me.jpg   # shown beside your bio until you set author.photo
 
 # --- Web address -------------------------------------------------------
 # For a GitHub user site, url is https://<username>.github.io and baseurl
@@ -70,7 +70,7 @@ navigation:
     url: /posts/
 navigation_right:
   - title: Download CV
-    url: /assets/cv.pdf
+    url: /assets/curriculum_english.pdf
 
 # =====================================================================
 #  Technical settings — you rarely need to touch anything below.
