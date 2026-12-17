@@ -13,7 +13,6 @@
 - date: 2026-09-14
   event: "New Directions in Semiclassical Gravity"
   place: "York"
-  kind: Participant
 
 - date: 2026-07-10
   title: "Gluing in Electromagnetism: a differential cohomology approach"
@@ -36,7 +35,6 @@
 - date: 2026-06-01
   event: "Conceptual Foundations of QFT Workshop"
   place: "Vienna"
-  kind: Participant
 
 - date: 2026-01-12
   title: "Gluing in Electromagnetism - a differential cohomology approach"
@@ -47,12 +45,10 @@
 - date: 2025-09-17
   event: "LQP51"
   place: "Leipzig"
-  kind: Participant
 
 - date: 2025-04-04
   event: "LQP50"
   place: "Göttingen"
-  kind: Participant
 
 - date: 2025-01-22
   title: "The interplay between boundary conditions and the Lorentzian Wetterich equation"
