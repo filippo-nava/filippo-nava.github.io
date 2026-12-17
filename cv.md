@@ -29,32 +29,32 @@ and the Lorentzian Wetterich Equation*, supervised by Prof. Claudio Dappiaggi.
 : **BSc in Physics**, Università degli Studi di Pavia.
 
 
-[//]: ## Positions and teaching
+[//]:## Positions and teaching
 
-2024 – present
-: Teaching assistant, *Quantum Mechanics II* and *Methods of Mathematical Physics*, Your University.
+[//]:2024 – present
+[//]:: Teaching assistant, *Quantum Mechanics II* and *Methods of Mathematical Physics*, Your University.
 
-## Awards and funding
+[//]:## Awards and funding
 
-2023
-: Doctoral studentship, Name of Funding Body.
+[//]:2023
+[//]:: Doctoral studentship, Name of Funding Body.
 
-## Schools and conferences
+[//]:## Schools and conferences
 
-2026
-: Name of Summer School, City.
+[//]:2026
+[//]:: Name of Summer School, City.
 
-2025
-: Name of Conference, City.
+[//]:2025
+[//]:: Name of Conference, City.
 
-## Talks
+[//]:## Talks
 
-See the [Research](../research/#talks) page.
+[//]:See the [Research](../research/#talks) page.
 
-## Skills
+[//]:## Skills
 
-Languages
-: English (fluent), Other Language (native).
+[//]:Languages
+[//]:: English (fluent), Other Language (native).
 
-Computing
-: Python, Mathematica, LaTeX.
+[//]:Computing
+[//]:: Python, Mathematica, LaTeX.
