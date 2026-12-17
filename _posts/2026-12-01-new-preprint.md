@@ -1,5 +1,5 @@
 ---
-title: "New preprint!"
+title: "New preprint"
 description: ""
 label: Preprint
 ---
