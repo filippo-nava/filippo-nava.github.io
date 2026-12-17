@@ -5,18 +5,18 @@
 #
 # The two entries below are placeholders: replace or delete them.
 
-- title: "Title of your second paper"
-  authors: "Y. Name"
+- title: "Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology"
+  authors: "Daan W. Janssen, F.N., Kasia Rejzner"
   year: 2026
-  arxiv: "2609.00000"
+  arxiv: "2612.27069"
   arxiv_class: "math-ph"
 
-- title: "Title of your first paper, possibly with $$\\mathfrak{sl}_2$$ in it"
-  authors: "A. Collaborator, Y. Name, B. Supervisor"
-  journal: "Lett. Math. Phys."
-  volume: "115"
-  pages: "42"
+- title: "On the interplay between boundary conditions and the Lorentzian Wetterich equation"
+  authors: "Claudio Dappiaggi, F.N., Luca Sinibaldi"
+  journal: "Rev. Math. Phys."
+  volume: "37"
+  pages: "38"
   year: 2025
-  arxiv: "2501.00000"
+  arxiv: "2401.07130"
   arxiv_class: "math-ph"
-  doi: "10.0000/placeholder"
+  doi: "10.1142/S0129055X24500314"
