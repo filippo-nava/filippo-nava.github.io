@@ -4,14 +4,64 @@
 #
 # The entries below are placeholders: replace or delete them.
 
-- date: 2026-09-14
-  title: "Title of your talk"
-  event: "Name of the conference or seminar"
-  place: "City"
-  slides: ""
+- date: 2026-10-05
+  title: "Relative form symmetries: Algebraic QFT and differential cohomology"
+  event: "Arnold Sommerfeld School"
+  place: "Munich"
+  kind: Gong talk
 
-- date: 2026-04-20
-  title: "Title of a poster"
-  event: "Spring School on Something"
-  place: "City"
-  kind: Poster
+- date: 2026-09-14
+  event: "New Directions in Semiclassical Gravity"
+  place: "York"
+  kind: Participant
+
+- date: 2026-07-10
+  title: "Gluing in Electromagnetism: a differential cohomology approach"
+  event: "RQI circuit"
+  place: "York"
+  kind: Speaker and organiser
+
+- date: 2026-07-08
+  title: "An algebraic QFT approach to extended observables for $U(1)$-gauge theory"
+  event: "77th NBMPS meeting"
+  place: "York"
+  kind: Invited speaker
+
+- date: 2026-06-29
+  title: "Gluing in quantum electromagnetism: a differential cohomology approach"
+  event: "Semi-Local Quantum Physics"
+  place: "York"
+  kind: Speaker
+
+- date: 2026-06-01
+  event: "Conceptual Foundations of QFT Workshop"
+  place: "Vienna"
+  kind: Participant
+
+- date: 2026-01-12
+  title: "Gluing in Electromagnetism - a differential cohomology approach"
+  event: "Renormalisation & SPDEs"
+  place: "Pavia"
+  kind: Invited speaker
+
+- date: 2025-09-17
+  event: "LQP51"
+  place: "Leipzig"
+  kind: Participant
+
+- date: 2025-04-04
+  event: "LQP50"
+  place: "Göttingen"
+  kind: Participant
+
+- date: 2025-01-22
+  title: "The interplay between boundary conditions and the Lorentzian Wetterich equation"
+  event: "AQFTUK"
+  place: "Lancaster"
+  kind: Speaker
+
+- date: 2024-11-07
+  title: "The interplay between boundary conditions and the Lorentzian Wetterich equation"
+  event: "LQP49"
+  place: "Erlangen"
+  kind: Speaker
