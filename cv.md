@@ -16,18 +16,20 @@ lede: Education, positions and teaching.
 
 ## Education
 
-2023 – present
-: **PhD in Mathematical Physics**, Your University.
-  Supervisor: Prof. Supervisor Name. Thesis: *Working title of your thesis*.
+2024 – present
+: **PhD in Mathematics**, University of York.
+  Supervisor: Prof. Kasia Rejzner. Thesis: *Quantum Field Theory on spacetimes with boundaries and corners*.
 
-2022 – 2023
-: **MSc in Theoretical Physics**, Previous University. Distinction.
-  Dissertation: *Title*, supervised by Dr. Someone.
+2020 – 2023
+: **MSc in Physics**, Università degli Studi di Pavia.
+  Dissertation: *Boundary effects
+and the Lorentzian Wetterich Equation*, supervised by Prof. Claudio Dappiaggi.
 
-2019 – 2022
-: **BSc in Physics**, Previous University. First-class honours.
+2017 – 2020
+: **BSc in Physics**, Università degli Studi di Pavia.
 
-## Positions and teaching
+
+[//]: ## Positions and teaching
 
 2024 – present
 : Teaching assistant, *Quantum Mechanics II* and *Methods of Mathematical Physics*, Your University.
