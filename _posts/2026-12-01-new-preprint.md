@@ -1,10 +1,10 @@
 ---
 title: "New preprint!"
-description: "Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology"
+description: ""
 label: Preprint
 ---
 
-My new paper, *Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology* is now on the arXiv! [arXiv:2612.27069](https://arxiv.org/abs/2612.27069). 
+My new paper, *Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology* is now on the arXiv! You can find it at [arXiv:2612.27069](https://arxiv.org/abs/2612.27069). 
 
 
 <!-- ---
