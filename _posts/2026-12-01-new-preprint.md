@@ -1,6 +1,6 @@
 ---
-title: "New preprint: Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology"
-description: "Description"
+title: "New preprint!"
+description: "Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology"
 label: Preprint
 ---
 
